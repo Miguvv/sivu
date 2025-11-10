@@ -1,0 +1,119 @@
+body {
+  background: linear-gradient(to bottom right, #b9fbc0, #d9f99d);
+  font-family: Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* LOGIN */
+.login-container {
+  width: 300px;
+  background-color: #ffffff;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  border-top: 6px solid #22c55e;
+  text-align: center;
+}
+
+h2 {
+  color: #15803d;
+  margin-bottom: 10px;
+}
+
+.intro-text {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+form {
+  text-align: left;
+}
+
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #15803d;
+}
+
+/* HOMEPAGE */
+.homepage {
+  width: 80%;
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+.homepage h1 {
+  text-align: center;
+  color: #166534;
+}
+
+.homepage p {
+  text-align: justify;
+  color: #333;
+}
+
+.links {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.links ul {
+  list-style-type: circle;
+}
+
+.links li {
+  margin: 5px 0;
+}
+
+.links a {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.images img {
+  width: 100px;
+  border-radius: 6px;
+  margin-left: 10px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 30px;
+  color: #555;
+}
